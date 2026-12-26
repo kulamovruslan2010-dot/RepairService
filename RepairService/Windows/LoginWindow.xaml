@@ -1,0 +1,19 @@
+<Window x:Class="RepairService.Windows.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сервис-центр — вход" Height="300" Width="440"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <StackPanel Margin="24">
+        <TextBlock Text="Система учёта заявок на ремонт техники"
+                   FontSize="17" FontWeight="Bold" TextWrapping="Wrap" Margin="0,0,0,20"/>
+        <TextBlock Text="Логин"/>
+        <TextBox x:Name="LoginBox" Margin="0,4,0,12"/>
+        <TextBlock Text="Пароль"/>
+        <PasswordBox x:Name="PasswordBox" Margin="0,4,0,12"/>
+        <Button x:Name="EnterButton" Content="Войти" Click="EnterButton_Click"
+                Padding="14,6" HorizontalAlignment="Left" Margin="0,6,0,10"/>
+        <TextBlock x:Name="ErrorText" Foreground="Red" TextWrapping="Wrap"/>
+        <TextBlock Foreground="Gray" Margin="0,10,0,0"
+                   Text="Демо-доступы: admin/admin123, master/master123, client/client123"/>
+    </StackPanel>
+</Window>
